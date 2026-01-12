@@ -1,0 +1,535 @@
+[
+  {
+    "variant": 1,
+    "file": "random_variants_output/projection_18_left_random_001.jpg",
+    "description": "yaw=-26.2\u00b0, pitch=+1.2\u00b0, roll=-7.5\u00b0, x=+0.277m, y=-0.202m, z=-0.133m",
+    "params": {
+      "yaw": -0.45714090195534074,
+      "pitch": 0.02136038932368245,
+      "roll": -0.13090334696583328,
+      "x": 0.2765295665574737,
+      "y": -0.20168877728235218,
+      "z": -0.13343166418254873
+    }
+  },
+  {
+    "variant": 2,
+    "file": "random_variants_output/projection_18_left_random_002.jpg",
+    "description": "yaw=-27.6\u00b0, pitch=-21.0\u00b0, roll=-6.1\u00b0, x=+0.025m, y=+0.004m, z=-0.122m",
+    "params": {
+      "yaw": -0.4821728890912709,
+      "pitch": -0.36594533436794396,
+      "roll": -0.10567992449357155,
+      "x": 0.02489126112394141,
+      "y": 0.004446413006986338,
+      "z": -0.1224303818880636
+    }
+  },
+  {
+    "variant": 3,
+    "file": "random_variants_output/projection_18_left_random_003.jpg",
+    "description": "yaw=-20.8\u00b0, pitch=+5.6\u00b0, roll=-26.2\u00b0, x=-0.034m, y=+0.001m, z=-0.243m",
+    "params": {
+      "yaw": -0.36341990173264405,
+      "pitch": 0.09737862878297765,
+      "roll": -0.4571966734571873,
+      "x": -0.034205263037567324,
+      "y": 0.0012484519937486782,
+      "z": -0.24300193489649335
+    }
+  },
+  {
+    "variant": 4,
+    "file": "random_variants_output/projection_18_left_random_004.jpg",
+    "description": "yaw=-24.5\u00b0, pitch=+13.2\u00b0, roll=+26.2\u00b0, x=-0.226m, y=-0.082m, z=+0.017m",
+    "params": {
+      "yaw": -0.42683896273885447,
+      "pitch": 0.23053969915989192,
+      "roll": 0.45696760387460866,
+      "x": -0.22568727302319308,
+      "y": -0.08175821361303151,
+      "z": 0.01743531769124418
+    }
+  },
+  {
+    "variant": 5,
+    "file": "random_variants_output/projection_18_left_random_005.jpg",
+    "description": "yaw=+19.3\u00b0, pitch=-21.2\u00b0, roll=+2.1\u00b0, x=+0.271m, y=+0.285m, z=-0.160m",
+    "params": {
+      "yaw": 0.3369252418095947,
+      "pitch": -0.37010605849405787,
+      "roll": 0.036678918161040075,
+      "x": 0.27117539934842577,
+      "y": 0.2850344003292528,
+      "z": -0.16043791321672288
+    }
+  },
+  {
+    "variant": 6,
+    "file": "random_variants_output/projection_18_left_random_006.jpg",
+    "description": "yaw=+14.0\u00b0, pitch=+25.2\u00b0, roll=+21.4\u00b0, x=-0.219m, y=-0.228m, z=+0.074m",
+    "params": {
+      "yaw": 0.24456971669321637,
+      "pitch": 0.4395502922901219,
+      "roll": 0.3740793568554731,
+      "x": -0.21921088734324412,
+      "y": -0.2278977696236742,
+      "z": 0.07420508501689593
+    }
+  },
+  {
+    "variant": 7,
+    "file": "random_variants_output/projection_18_left_random_007.jpg",
+    "description": "yaw=-2.9\u00b0, pitch=-19.8\u00b0, roll=+25.9\u00b0, x=+0.283m, y=+0.211m, z=+0.248m",
+    "params": {
+      "yaw": -0.05131148688315701,
+      "pitch": -0.3452583727806664,
+      "roll": 0.4524115212008899,
+      "x": 0.28276934093451017,
+      "y": 0.2106143598230859,
+      "z": 0.2482785939214231
+    }
+  },
+  {
+    "variant": 8,
+    "file": "random_variants_output/projection_18_left_random_008.jpg",
+    "description": "yaw=+3.0\u00b0, pitch=-8.9\u00b0, roll=-7.6\u00b0, x=+0.216m, y=-0.200m, z=-0.190m",
+    "params": {
+      "yaw": 0.052830688919959234,
+      "pitch": -0.1558881157504317,
+      "roll": -0.13289696158413222,
+      "x": 0.2161713886898688,
+      "y": -0.20009438505234445,
+      "z": -0.1895470814045369
+    }
+  },
+  {
+    "variant": 10,
+    "file": "random_variants_output/projection_18_left_random_010.jpg",
+    "description": "yaw=-14.8\u00b0, pitch=+5.1\u00b0, roll=+11.7\u00b0, x=-0.087m, y=+0.125m, z=-0.131m",
+    "params": {
+      "yaw": -0.25762059131529735,
+      "pitch": 0.08830579744271361,
+      "roll": 0.20422634741663093,
+      "x": -0.08708771350687888,
+      "y": 0.12546611826347664,
+      "z": -0.1313295851973012
+    }
+  },
+  {
+    "variant": 11,
+    "file": "random_variants_output/projection_18_left_random_011.jpg",
+    "description": "yaw=+1.8\u00b0, pitch=+27.3\u00b0, roll=+0.7\u00b0, x=-0.226m, y=-0.004m, z=+0.184m",
+    "params": {
+      "yaw": 0.030976612262642256,
+      "pitch": 0.4772683767851831,
+      "roll": 0.01282800147071017,
+      "x": -0.22566236556721458,
+      "y": -0.004461012142068732,
+      "z": 0.1844577574089965
+    }
+  },
+  {
+    "variant": 12,
+    "file": "random_variants_output/projection_18_left_random_012.jpg",
+    "description": "yaw=-8.9\u00b0, pitch=+21.1\u00b0, roll=+16.5\u00b0, x=+0.287m, y=-0.250m, z=+0.177m",
+    "params": {
+      "yaw": -0.1559076757512966,
+      "pitch": 0.36751684235477267,
+      "roll": 0.2875991664746239,
+      "x": 0.28670534903079786,
+      "y": -0.2500478757503586,
+      "z": 0.17732947823548645
+    }
+  },
+  {
+    "variant": 13,
+    "file": "random_variants_output/projection_18_left_random_013.jpg",
+    "description": "yaw=+0.8\u00b0, pitch=+3.4\u00b0, roll=-22.3\u00b0, x=+0.232m, y=+0.207m, z=+0.214m",
+    "params": {
+      "yaw": 0.01340143419446449,
+      "pitch": 0.05945494849511235,
+      "roll": -0.3896527475688001,
+      "x": 0.23160785076435492,
+      "y": 0.2069985438110427,
+      "z": 0.21357207592114197
+    }
+  },
+  {
+    "variant": 15,
+    "file": "random_variants_output/projection_18_left_random_015.jpg",
+    "description": "yaw=-25.1\u00b0, pitch=-6.7\u00b0, roll=-2.0\u00b0, x=+0.079m, y=-0.249m, z=-0.140m",
+    "params": {
+      "yaw": -0.43826002724670265,
+      "pitch": -0.1174362192100028,
+      "roll": -0.03455672535057619,
+      "x": 0.07928225992863064,
+      "y": -0.24918460751037455,
+      "z": -0.13953896357898674
+    }
+  },
+  {
+    "variant": 16,
+    "file": "random_variants_output/projection_18_left_random_016.jpg",
+    "description": "yaw=+24.2\u00b0, pitch=-15.0\u00b0, roll=+25.1\u00b0, x=-0.089m, y=-0.049m, z=+0.027m",
+    "params": {
+      "yaw": 0.42175705805966157,
+      "pitch": -0.2620722779026585,
+      "roll": 0.43731192163594157,
+      "x": -0.08918218309756576,
+      "y": -0.048614297337222334,
+      "z": 0.027065970652563
+    }
+  },
+  {
+    "variant": 17,
+    "file": "random_variants_output/projection_18_left_random_017.jpg",
+    "description": "yaw=+0.5\u00b0, pitch=+19.0\u00b0, roll=-19.7\u00b0, x=+0.195m, y=-0.248m, z=-0.177m",
+    "params": {
+      "yaw": 0.009300138477412845,
+      "pitch": 0.3308230456779171,
+      "roll": -0.34468654722599334,
+      "x": 0.19479384446492654,
+      "y": -0.24764724614906375,
+      "z": -0.1766342962983068
+    }
+  },
+  {
+    "variant": 18,
+    "file": "random_variants_output/projection_18_left_random_018.jpg",
+    "description": "yaw=+20.1\u00b0, pitch=-0.0\u00b0, roll=+14.3\u00b0, x=+0.059m, y=+0.015m, z=+0.247m",
+    "params": {
+      "yaw": 0.351644842833544,
+      "pitch": -0.0001269268207113594,
+      "roll": 0.2501476766214651,
+      "x": 0.05908897886686959,
+      "y": 0.015182566822969978,
+      "z": 0.24690128224924474
+    }
+  },
+  {
+    "variant": 20,
+    "file": "random_variants_output/projection_18_left_random_020.jpg",
+    "description": "yaw=+3.6\u00b0, pitch=+21.7\u00b0, roll=-14.1\u00b0, x=+0.149m, y=+0.045m, z=+0.267m",
+    "params": {
+      "yaw": 0.06283123369533461,
+      "pitch": 0.37848985037249194,
+      "roll": -0.24569768904813705,
+      "x": 0.14927204087098495,
+      "y": 0.04515779703909417,
+      "z": 0.26737138318057735
+    }
+  },
+  {
+    "variant": 21,
+    "file": "random_variants_output/projection_18_left_random_021.jpg",
+    "description": "yaw=+10.4\u00b0, pitch=-8.1\u00b0, roll=-10.2\u00b0, x=+0.281m, y=+0.251m, z=-0.241m",
+    "params": {
+      "yaw": 0.18223962149870643,
+      "pitch": -0.14203713553467312,
+      "roll": -0.17854615929082152,
+      "x": 0.2805300788169967,
+      "y": 0.2511153991707414,
+      "z": -0.24114680366827923
+    }
+  },
+  {
+    "variant": 22,
+    "file": "random_variants_output/projection_18_left_random_022.jpg",
+    "description": "yaw=-15.7\u00b0, pitch=+23.5\u00b0, roll=+7.2\u00b0, x=-0.291m, y=+0.064m, z=+0.064m",
+    "params": {
+      "yaw": -0.27317014110320315,
+      "pitch": 0.410952424467789,
+      "roll": 0.12543291786983657,
+      "x": -0.29126716679115516,
+      "y": 0.06388104842000059,
+      "z": 0.06444685035935332
+    }
+  },
+  {
+    "variant": 23,
+    "file": "random_variants_output/projection_18_left_random_023.jpg",
+    "description": "yaw=+11.6\u00b0, pitch=-22.2\u00b0, roll=-21.5\u00b0, x=+0.009m, y=+0.162m, z=+0.005m",
+    "params": {
+      "yaw": 0.20230917192963072,
+      "pitch": -0.3879493700850897,
+      "roll": -0.37513897693411036,
+      "x": 0.008843078285849182,
+      "y": 0.16176455013961966,
+      "z": 0.005291129041491871
+    }
+  },
+  {
+    "variant": 25,
+    "file": "random_variants_output/projection_18_left_random_025.jpg",
+    "description": "yaw=-22.5\u00b0, pitch=-3.5\u00b0, roll=+19.2\u00b0, x=+0.223m, y=-0.263m, z=-0.275m",
+    "params": {
+      "yaw": -0.39204982086335394,
+      "pitch": -0.06133033091722373,
+      "roll": 0.33472319880861334,
+      "x": 0.22339829272782202,
+      "y": -0.26304101286381637,
+      "z": -0.2754777509196224
+    }
+  },
+  {
+    "variant": 26,
+    "file": "random_variants_output/projection_18_left_random_026.jpg",
+    "description": "yaw=+22.9\u00b0, pitch=+9.2\u00b0, roll=-28.6\u00b0, x=+0.298m, y=-0.065m, z=+0.133m",
+    "params": {
+      "yaw": 0.39928976661547555,
+      "pitch": 0.16016624821859626,
+      "roll": -0.4994565288649203,
+      "x": 0.29754912531156835,
+      "y": -0.06517293712881617,
+      "z": 0.1329268104758654
+    }
+  },
+  {
+    "variant": 27,
+    "file": "random_variants_output/projection_18_left_random_027.jpg",
+    "description": "yaw=+24.6\u00b0, pitch=+17.8\u00b0, roll=-25.7\u00b0, x=-0.176m, y=+0.284m, z=-0.236m",
+    "params": {
+      "yaw": 0.42853797151765494,
+      "pitch": 0.3104408570126185,
+      "roll": -0.44871397659979306,
+      "x": -0.17559817093451963,
+      "y": 0.2843461932725719,
+      "z": -0.2356174516464058
+    }
+  },
+  {
+    "variant": 28,
+    "file": "random_variants_output/projection_18_left_random_028.jpg",
+    "description": "yaw=+4.6\u00b0, pitch=-17.0\u00b0, roll=-24.1\u00b0, x=+0.019m, y=+0.269m, z=+0.146m",
+    "params": {
+      "yaw": 0.08088809607216851,
+      "pitch": -0.2963498730094868,
+      "roll": -0.4205947605608834,
+      "x": 0.018959141848914063,
+      "y": 0.2691693227457153,
+      "z": 0.14554944470157932
+    }
+  },
+  {
+    "variant": 30,
+    "file": "random_variants_output/projection_18_left_random_030.jpg",
+    "description": "yaw=-8.5\u00b0, pitch=-19.7\u00b0, roll=+14.8\u00b0, x=+0.186m, y=-0.287m, z=+0.051m",
+    "params": {
+      "yaw": -0.14843061795429724,
+      "pitch": -0.3429926464883558,
+      "roll": 0.258069496505377,
+      "x": 0.1856650076190588,
+      "y": -0.28724946234506277,
+      "z": 0.05073599327094758
+    }
+  },
+  {
+    "variant": 31,
+    "file": "random_variants_output/projection_18_left_random_031.jpg",
+    "description": "yaw=-8.8\u00b0, pitch=-20.2\u00b0, roll=-27.0\u00b0, x=+0.052m, y=-0.019m, z=-0.121m",
+    "params": {
+      "yaw": -0.15355319194517292,
+      "pitch": -0.35216307565143745,
+      "roll": -0.4705128374595834,
+      "x": 0.05190080678426323,
+      "y": -0.018663734205599858,
+      "z": -0.12054694779717157
+    }
+  },
+  {
+    "variant": 32,
+    "file": "random_variants_output/projection_18_left_random_032.jpg",
+    "description": "yaw=+19.7\u00b0, pitch=+19.6\u00b0, roll=+17.9\u00b0, x=+0.161m, y=+0.149m, z=+0.191m",
+    "params": {
+      "yaw": 0.34458980178231624,
+      "pitch": 0.3412594968082975,
+      "roll": 0.3129281068776413,
+      "x": 0.16084986950029367,
+      "y": 0.14930700047676687,
+      "z": 0.19123360582618526
+    }
+  },
+  {
+    "variant": 33,
+    "file": "random_variants_output/projection_18_left_random_033.jpg",
+    "description": "yaw=+18.6\u00b0, pitch=+20.3\u00b0, roll=+20.2\u00b0, x=+0.083m, y=-0.299m, z=+0.234m",
+    "params": {
+      "yaw": 0.32387099083697524,
+      "pitch": 0.35431453186287243,
+      "roll": 0.35213105987805904,
+      "x": 0.08342568746389645,
+      "y": -0.29871227198697864,
+      "z": 0.23373398826038788
+    }
+  },
+  {
+    "variant": 35,
+    "file": "random_variants_output/projection_18_left_random_035.jpg",
+    "description": "yaw=-23.1\u00b0, pitch=+24.7\u00b0, roll=+2.7\u00b0, x=+0.258m, y=+0.261m, z=+0.113m",
+    "params": {
+      "yaw": -0.4039854100308977,
+      "pitch": 0.4313495986593048,
+      "roll": 0.046402941473306814,
+      "x": 0.2580975154256098,
+      "y": 0.26131129138574644,
+      "z": 0.1127363439686811
+    }
+  },
+  {
+    "variant": 36,
+    "file": "random_variants_output/projection_18_left_random_036.jpg",
+    "description": "yaw=+12.6\u00b0, pitch=-22.6\u00b0, roll=+24.7\u00b0, x=-0.061m, y=+0.018m, z=-0.005m",
+    "params": {
+      "yaw": 0.2202098528454356,
+      "pitch": -0.3940893486453695,
+      "roll": 0.43155851044570526,
+      "x": -0.060785617716501206,
+      "y": 0.017965444069253267,
+      "z": -0.004635684029510367
+    }
+  },
+  {
+    "variant": 37,
+    "file": "random_variants_output/projection_18_left_random_037.jpg",
+    "description": "yaw=-27.9\u00b0, pitch=+23.0\u00b0, roll=-26.8\u00b0, x=-0.180m, y=+0.256m, z=-0.118m",
+    "params": {
+      "yaw": -0.48716335857945536,
+      "pitch": 0.4018035970015117,
+      "roll": -0.4675605782524632,
+      "x": -0.1796736956641934,
+      "y": 0.2560781601564838,
+      "z": -0.11766905595551644
+    }
+  },
+  {
+    "variant": 38,
+    "file": "random_variants_output/projection_18_left_random_038.jpg",
+    "description": "yaw=+21.2\u00b0, pitch=+2.2\u00b0, roll=-2.2\u00b0, x=-0.289m, y=-0.038m, z=-0.090m",
+    "params": {
+      "yaw": 0.37003583967683584,
+      "pitch": 0.03835460500591781,
+      "roll": -0.038239640194134616,
+      "x": -0.28935827168441347,
+      "y": -0.037547106678617714,
+      "z": -0.08968319533057059
+    }
+  },
+  {
+    "variant": 40,
+    "file": "random_variants_output/projection_18_left_random_040.jpg",
+    "description": "yaw=-17.5\u00b0, pitch=+27.9\u00b0, roll=+8.9\u00b0, x=+0.144m, y=-0.170m, z=+0.088m",
+    "params": {
+      "yaw": -0.30587594733968915,
+      "pitch": 0.4865618073975715,
+      "roll": 0.15499885962594373,
+      "x": 0.14376858733506753,
+      "y": -0.17031804165321562,
+      "z": 0.08761905193013664
+    }
+  },
+  {
+    "variant": 41,
+    "file": "random_variants_output/projection_18_left_random_041.jpg",
+    "description": "yaw=+24.4\u00b0, pitch=-8.5\u00b0, roll=-23.6\u00b0, x=-0.288m, y=+0.155m, z=-0.103m",
+    "params": {
+      "yaw": 0.4255196366274726,
+      "pitch": -0.14869837691367505,
+      "roll": -0.4123084156508968,
+      "x": -0.2878514378680257,
+      "y": 0.15519186920768413,
+      "z": -0.10323280715264174
+    }
+  },
+  {
+    "variant": 42,
+    "file": "random_variants_output/projection_18_left_random_042.jpg",
+    "description": "yaw=+12.3\u00b0, pitch=+7.1\u00b0, roll=+23.1\u00b0, x=-0.085m, y=-0.151m, z=-0.046m",
+    "params": {
+      "yaw": 0.21503719643392205,
+      "pitch": 0.12306394454569236,
+      "roll": 0.40276881316910595,
+      "x": -0.08505630496718589,
+      "y": -0.15052862304516845,
+      "z": -0.046078163120802595
+    }
+  },
+  {
+    "variant": 43,
+    "file": "random_variants_output/projection_18_left_random_043.jpg",
+    "description": "yaw=+9.7\u00b0, pitch=+26.0\u00b0, roll=+28.2\u00b0, x=-0.286m, y=+0.053m, z=-0.189m",
+    "params": {
+      "yaw": 0.1690432402730947,
+      "pitch": 0.45309523289988174,
+      "roll": 0.4918103525088665,
+      "x": -0.28621699865512157,
+      "y": 0.053017571948170084,
+      "z": -0.18861600508403217
+    }
+  },
+  {
+    "variant": 45,
+    "file": "random_variants_output/projection_18_left_random_045.jpg",
+    "description": "yaw=-4.9\u00b0, pitch=-22.1\u00b0, roll=+19.7\u00b0, x=+0.068m, y=-0.162m, z=-0.260m",
+    "params": {
+      "yaw": -0.08590585221777447,
+      "pitch": -0.38629485312835676,
+      "roll": 0.34354517788738737,
+      "x": 0.06759460297100461,
+      "y": -0.16221938034452438,
+      "z": -0.2603006224799001
+    }
+  },
+  {
+    "variant": 46,
+    "file": "random_variants_output/projection_18_left_random_046.jpg",
+    "description": "yaw=+22.4\u00b0, pitch=+5.8\u00b0, roll=-15.3\u00b0, x=+0.213m, y=-0.104m, z=+0.214m",
+    "params": {
+      "yaw": 0.3916919423530403,
+      "pitch": 0.10132108602855561,
+      "roll": -0.2677665178316524,
+      "x": 0.21320300181045798,
+      "y": -0.10422278716375091,
+      "z": 0.21352431337005534
+    }
+  },
+  {
+    "variant": 47,
+    "file": "random_variants_output/projection_18_left_random_047.jpg",
+    "description": "yaw=-16.5\u00b0, pitch=+25.4\u00b0, roll=+9.0\u00b0, x=+0.122m, y=+0.158m, z=-0.202m",
+    "params": {
+      "yaw": -0.28824932948016535,
+      "pitch": 0.4428277926367109,
+      "roll": 0.15783856923235406,
+      "x": 0.1216445182723524,
+      "y": 0.15808659704316147,
+      "z": -0.20243472476073898
+    }
+  },
+  {
+    "variant": 48,
+    "file": "random_variants_output/projection_18_left_random_048.jpg",
+    "description": "yaw=+5.6\u00b0, pitch=+2.5\u00b0, roll=-11.1\u00b0, x=-0.282m, y=-0.185m, z=-0.156m",
+    "params": {
+      "yaw": 0.09754946752687332,
+      "pitch": 0.04362354719194017,
+      "roll": -0.19418460017928463,
+      "x": -0.2818273052235972,
+      "y": -0.18479943140292573,
+      "z": -0.15557385840542862
+    }
+  },
+  {
+    "variant": 50,
+    "file": "random_variants_output/projection_18_left_random_050.jpg",
+    "description": "yaw=+0.2\u00b0, pitch=-18.7\u00b0, roll=-21.0\u00b0, x=-0.123m, y=+0.176m, z=-0.266m",
+    "params": {
+      "yaw": 0.0040491601402726785,
+      "pitch": -0.325663158693527,
+      "roll": -0.3659070475347619,
+      "x": -0.1226933682774459,
+      "y": 0.1763226309927261,
+      "z": -0.26636624962447314
+    }
+  }
+]

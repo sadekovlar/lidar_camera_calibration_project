@@ -1,0 +1,10 @@
+<launch>
+  <rosparam command="load" file="$(find livox_camera_calib)/config/multi_calib.yaml" />
+  <node 
+    pkg="livox_camera_calib"
+    type="lidar_camera_multi_calib"
+    name="lidar_camera_multi_calib"
+    output="screen"
+  />
+</launch>
+

@@ -1,0 +1,157 @@
+{
+  "total_variants": 15,
+  "successful": 15,
+  "failed": 0,
+  "variants": [
+    {
+      "variant_number": 1,
+      "variant_name": "yaw-45_pitch-20_z-0.5_roll0",
+      "yaw": -45,
+      "pitch": -20,
+      "z": -0.5,
+      "roll": 0,
+      "output_file": "projection_18_left_variant01_yaw-45_pitch-20_z-0.5_roll0.jpg",
+      "success": true
+    },
+    {
+      "variant_number": 2,
+      "variant_name": "yaw-45_pitch-15_z-0.3_roll0",
+      "yaw": -45,
+      "pitch": -15,
+      "z": -0.3,
+      "roll": 0,
+      "output_file": "projection_18_left_variant02_yaw-45_pitch-15_z-0.3_roll0.jpg",
+      "success": true
+    },
+    {
+      "variant_number": 3,
+      "variant_name": "yaw-45_pitch-10_z0.0_roll180",
+      "yaw": -45,
+      "pitch": -10,
+      "z": 0,
+      "roll": 180,
+      "output_file": "projection_18_left_variant03_yaw-45_pitch-10_z0.0_roll180.jpg",
+      "success": true
+    },
+    {
+      "variant_number": 4,
+      "variant_name": "yaw-45_pitch-15_z-0.5_roll180",
+      "yaw": -45,
+      "pitch": -15,
+      "z": -0.5,
+      "roll": 180,
+      "output_file": "projection_18_left_variant04_yaw-45_pitch-15_z-0.5_roll180.jpg",
+      "success": true
+    },
+    {
+      "variant_number": 5,
+      "variant_name": "yaw-45_pitch-20_z-0.3_roll0",
+      "yaw": -45,
+      "pitch": -20,
+      "z": -0.3,
+      "roll": 0,
+      "output_file": "projection_18_left_variant05_yaw-45_pitch-20_z-0.3_roll0.jpg",
+      "success": true
+    },
+    {
+      "variant_number": 6,
+      "variant_name": "yaw-30_pitch-15_z-0.3_roll0",
+      "yaw": -30,
+      "pitch": -15,
+      "z": -0.3,
+      "roll": 0,
+      "output_file": "projection_18_left_variant06_yaw-30_pitch-15_z-0.3_roll0.jpg",
+      "success": true
+    },
+    {
+      "variant_number": 7,
+      "variant_name": "yaw-30_pitch-10_z-0.5_roll180",
+      "yaw": -30,
+      "pitch": -10,
+      "z": -0.5,
+      "roll": 180,
+      "output_file": "projection_18_left_variant07_yaw-30_pitch-10_z-0.5_roll180.jpg",
+      "success": true
+    },
+    {
+      "variant_number": 8,
+      "variant_name": "yaw-15_pitch-20_z0.0_roll0",
+      "yaw": -15,
+      "pitch": -20,
+      "z": 0,
+      "roll": 0,
+      "output_file": "projection_18_left_variant08_yaw-15_pitch-20_z0.0_roll0.jpg",
+      "success": true
+    },
+    {
+      "variant_number": 9,
+      "variant_name": "yaw-15_pitch-15_z-0.3_roll180",
+      "yaw": -15,
+      "pitch": -15,
+      "z": -0.3,
+      "roll": 180,
+      "output_file": "projection_18_left_variant09_yaw-15_pitch-15_z-0.3_roll180.jpg",
+      "success": true
+    },
+    {
+      "variant_number": 10,
+      "variant_name": "yaw+0_pitch-20_z-0.5_roll0",
+      "yaw": 0,
+      "pitch": -20,
+      "z": -0.5,
+      "roll": 0,
+      "output_file": "projection_18_left_variant10_yaw+0_pitch-20_z-0.5_roll0.jpg",
+      "success": true
+    },
+    {
+      "variant_number": 11,
+      "variant_name": "yaw+0_pitch-15_z-0.3_roll180",
+      "yaw": 0,
+      "pitch": -15,
+      "z": -0.3,
+      "roll": 180,
+      "output_file": "projection_18_left_variant11_yaw+0_pitch-15_z-0.3_roll180.jpg",
+      "success": true
+    },
+    {
+      "variant_number": 12,
+      "variant_name": "yaw+0_pitch-10_z0.0_roll0",
+      "yaw": 0,
+      "pitch": -10,
+      "z": 0,
+      "roll": 0,
+      "output_file": "projection_18_left_variant12_yaw+0_pitch-10_z0.0_roll0.jpg",
+      "success": true
+    },
+    {
+      "variant_number": 13,
+      "variant_name": "yaw+15_pitch-20_z-0.3_roll0",
+      "yaw": 15,
+      "pitch": -20,
+      "z": -0.3,
+      "roll": 0,
+      "output_file": "projection_18_left_variant13_yaw+15_pitch-20_z-0.3_roll0.jpg",
+      "success": true
+    },
+    {
+      "variant_number": 14,
+      "variant_name": "yaw+15_pitch-15_z-0.5_roll180",
+      "yaw": 15,
+      "pitch": -15,
+      "z": -0.5,
+      "roll": 180,
+      "output_file": "projection_18_left_variant14_yaw+15_pitch-15_z-0.5_roll180.jpg",
+      "success": true
+    },
+    {
+      "variant_number": 15,
+      "variant_name": "yaw+15_pitch-10_z-0.3_roll0",
+      "yaw": 15,
+      "pitch": -10,
+      "z": -0.3,
+      "roll": 0,
+      "output_file": "projection_18_left_variant15_yaw+15_pitch-10_z-0.3_roll0.jpg",
+      "success": true
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+%YAML:1.0
+# ============================================================================
+# ОПТИМАЛЬНЫЕ ПАРАМЕТРЫ ДЛЯ TARGETLESS КАЛИБРОВКИ (2025)
+# Точность: 2-5 см, <0.3° без использования шахматной доски
+# ============================================================================
+
+# Topic name in rosbag
+PointCloudTopic: "/livox/lidar"
+ImageTopic: "/camera/color/image_raw"
+
+# Lidar Data type(custom msg or pointcloud2)
+Data.custom_msg: 0
+
+# Initial extrinsic (usually provided by hand measurement or cad design)
+# Будет автоматически обновляться после первого этапа калибровки
+ExtrinsicMat: !!opencv-matrix
+  rows: 4
+  cols: 4
+  dt: d
+  data: [0.0,   -1.0,   0.0,    0.0,
+         0.0,  0.0,  -1.0,    0.0,
+         1.0,   0.0,    0.0,    0.0,
+         0.0,   0.0,    0.0,    1.0]
+
+# ============================================================================
+# ПАРАМЕТРЫ ОПТИМИЗАЦИИ (КРИТИЧНО ДЛЯ ТОЧНОСТИ)
+# ============================================================================
+optimization:
+  max_iter: 200                    # Увеличено для лучшей сходимости
+  edge_threshold: 25               # Порог для отбора краев (пиксели)
+  intensity_threshold: 8            # Порог интенсивности (для Mid-40 можно 5)
+  min_distance: 1.5                # Минимальная дистанция (метры)
+  max_distance: 70.0                # Максимальная дистанция (метры)
+  weight_edge: 1.0                  # Вес краев в оптимизации
+  weight_intensity: 2.0            # Вес интенсивности (Livox дает стабильную интенсивность)
+  use_intensity: true               # Использовать интенсивность
+  use_rough_calib: true             # Использовать грубую калибровку
+  plane_distance_threshold: 0.12    # Порог расстояния до плоскости
+  use_plane_constraint: true        # Использовать ограничения плоскостей
+
+# ============================================================================
+# ПАРАМЕТРЫ CANNY EDGE EXTRACTION
+# ============================================================================
+Canny.gray_threshold: 20
+Canny.len_threshold: 200
+
+# ============================================================================
+# ПАРАМЕТРЫ VOXEL CUTTING & PLANE FITTING & EDGE EXTRACTION
+# ============================================================================
+Voxel.size: 1.0
+Voxel.down_sample_size: 0.02
+Plane.min_points_size: 60
+Plane.normal_theta_min: 30
+Plane.normal_theta_max: 150
+Plane.max_size: 5
+Ransac.dis_threshold: 0.015
+Ransac.iter_num: 200
+Edge.min_dis_threshold: 0.03
+Edge.max_dis_threshold: 0.06
+
+# ============================================================================
+# ПАРАМЕТРЫ ДЛЯ COLOR POINT CLOUDS
+# ============================================================================
+Color.dense: 1
+Color.intensity_threshold: 8       # Согласовано с optimization.intensity_threshold
+

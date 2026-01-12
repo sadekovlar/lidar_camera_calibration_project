@@ -1,0 +1,46 @@
+FROM osrf/ros:noetic-desktop-full
+
+# Устанавливаем системные зависимости
+RUN apt-get update && apt-get install -y \
+    python3-pip \
+    python3-opencv \
+    python3-numpy \
+    libceres-dev \
+    libeigen3-dev \
+    libpcl-dev \
+    libopencv-dev \
+    python3-catkin-tools \
+    python3-rosdep \
+    python3-rosinstall \
+    python3-rosinstall-generator \
+    python3-wstool \
+    build-essential \
+    && rm -rf /var/lib/apt/lists/*
+
+# Устанавливаем Python зависимости
+RUN python3 -m pip install --no-cache-dir --user \
+    opencv-python \
+    numpy \
+    pyyaml \
+    open3d \
+    && rm -rf /var/lib/apt/lists/*
+
+# Инициализируем rosdep
+RUN rosdep update
+
+# Создаем рабочую директорию
+WORKDIR /workspace
+
+# Устанавливаем переменные окружения
+ENV PYTHONPATH="${PYTHONPATH}:/root/.local/lib/python3.10/site-packages"
+ENV ROS_DISTRO=noetic
+
+# Точка входа
+CMD ["/bin/bash"]
+
+
+
+
+
+
+

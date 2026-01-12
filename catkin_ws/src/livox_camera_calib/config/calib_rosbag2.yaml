@@ -1,0 +1,24 @@
+common:
+  image_file: /workspace/data/rosbag2_extracted/image/frame_000003.png
+  pcd_file: /workspace/data/rosbag2_extracted/pcd/cloud_000000.pcd
+  result_file: /workspace/results_rosbag2/extrinsic.txt
+camera:
+  camera_matrix:
+  - 682.225
+  - 0.0
+  - 479.1635
+  - 0.0
+  - 683.23
+  - 267.537
+  - 0.0
+  - 0.0
+  - 1.0
+  dist_coeffs:
+  - 0.0958277
+  - -0.198233
+  - -0.000147133
+  - -0.000430056
+  - 0.0
+calib:
+  calib_config_file: /workspace/catkin_ws/src/livox_camera_calib/config/config_outdoor.yaml
+  use_rough_calib: true

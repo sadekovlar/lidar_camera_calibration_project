@@ -1,0 +1,41 @@
+FROM osrf/ros:humble-desktop-full
+
+# Устанавливаем системные зависимости
+RUN apt-get update && apt-get install -y \
+    python3-pip \
+    python3-opencv \
+    python3-numpy \
+    python3-rosinstall \
+    && rm -rf /var/lib/apt/lists/*
+
+# Устанавливаем Python зависимости для работы с MCAP
+# rosbags - основная библиотека для работы с rosbag2/MCAP
+# mcap и mcap-ros2-support - альтернатива для работы с MCAP
+# sensor-msgs - для работы с ROS 2 сообщениями (включает поддержку PointCloud2)
+# tqdm - для прогресс-бара
+# Примечание: ros-numpy не существует как отдельный пакет, используем альтернативный метод парсинга
+RUN python3 -m pip install --no-cache-dir --user \
+    rosbags \
+    mcap \
+    mcap-ros2-support \
+    tqdm \
+    && apt-get update && apt-get install -y -qq \
+    ros-humble-sensor-msgs \
+    ros-humble-sensor-msgs-py \
+    && rm -rf /var/lib/apt/lists/*
+    
+# Добавляем пользовательские пакеты в PYTHONPATH
+ENV PYTHONPATH="${PYTHONPATH}:/root/.local/lib/python3.10/site-packages"
+
+# Создаем рабочую директорию
+WORKDIR /workspace
+
+# Копируем скрипт
+COPY export_synced_pairs.py /workspace/
+
+# Делаем скрипт исполняемым
+RUN chmod +x /workspace/export_synced_pairs.py
+
+# Устанавливаем точку входа
+ENTRYPOINT ["/workspace/export_synced_pairs.py"]
+

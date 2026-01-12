@@ -1,0 +1,16 @@
+common:
+  image_path: /workspace/data/multi_scene/image
+  pcd_path: /workspace/data/multi_scene/pcd
+  result_path: /workspace/results_multi_scene/extrinsic.txt
+  data_num: 28
+camera:
+  # Параметры камеры для frontImage (стандартная модель, не fisheye)
+  # Размер: зависит от камеры
+  camera_matrix: [682.225, 0.0, 479.1635,
+                   0.0, 683.23, 267.537,
+                   0.0, 0.0, 1.0]
+  # Коэффициенты дисторсии для стандартной модели (k1, k2, p1, p2, k3)
+  dist_coeffs: [0.0958277, -0.198233, -0.000147133, -0.000430056, 0.0]
+calib:
+  calib_config_file: /workspace/catkin_ws/src/livox_camera_calib/config/config_indoor.yaml
+  use_rough_calib: true

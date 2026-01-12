@@ -1,0 +1,14 @@
+common:
+  image_path: /workspace/data/examples/multi_scene/image
+  pcd_path: /workspace/data/examples/multi_scene/pcd
+  result_path: /workspace/results_example_multi/extrinsic.txt
+  data_num: 3
+camera:
+  # Параметры для MVS camera (из примера)
+  camera_matrix: [1704.1857, 0.0, 886.5115,
+                   0.0, 1719.5228, 467.9244,
+                   0.0, 0.0, 1.0]
+  dist_coeffs: [-0.0963, 0.0708, 0.0011, -0.0017, 0.000000]
+calib:
+  calib_config_file: /workspace/catkin_ws/src/livox_camera_calib/config/config_outdoor.yaml
+  use_rough_calib: true

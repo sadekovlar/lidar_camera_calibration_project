@@ -1,0 +1,36 @@
+%YAML:1.0
+
+# Topic name in rosbag
+PointCloudTopic: "/livox/lidar"
+ImageTopic: "/camera/color/image_raw"
+
+# Initial extrinsic (используем матрицу из outdoor калибровки как начальное приближение)
+# Rough calibration автоматически найдет правильную матрицу
+
+ExtrinsicMat: !!opencv-matrix
+  rows: 4
+  cols: 4
+  dt: d
+  # Начальная матрица из /tf_static (base_link_ar13 -> minsEth_livox)
+  # Yaw: +89.99°, Pitch: +33.98°, Roll: 0°
+  # Translation: x=0, y=0.62m, z=1.75m
+  data: [0.000080, -1.000000, 0.000054, 0.000000,
+         0.829268, 0.000096, 0.558851, 0.620000,
+        -0.558851, 0.000000, 0.829268, 1.750000,
+         0.000000, 0.000000, 0.000000, 1.000000]
+# Params for Canny Edge Extraction
+
+Canny.gray_threshold: 10
+Canny.len_threshold: 200
+
+# Params for Voxel Cutting & Plane Fitting & Edge Extraction
+# Более мягкие параметры для indoor сцены
+Voxel.size: 0.5
+Voxel.down_sample_size: 0.05
+Plane.min_points_size: 20
+Plane.normal_theta_min: 30
+Plane.normal_theta_max: 150
+Plane.max_size: 10
+Ransac.dis_threshold: 0.03
+Edge.min_dis_threshold: 0.05
+Edge.max_dis_threshold: 0.1

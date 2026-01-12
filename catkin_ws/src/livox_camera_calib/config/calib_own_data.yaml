@@ -1,0 +1,25 @@
+common:
+  image_file: /workspace/data/calib/image/002.003_left_synced.png
+  pcd_file: /workspace/data/calib/pcd/new.002.003.robosenseCapture2_624930.pcd
+  result_file: /workspace/results_single_own/extrinsic.txt
+camera:
+  # Параметры камеры (из вашего конфига)
+  camera_matrix:
+  - 682.225
+  - 0.0
+  - 479.1635
+  - 0.0
+  - 683.23
+  - 267.537
+  - 0.0
+  - 0.0
+  - 1.0
+  dist_coeffs:
+  - 0.0958277
+  - -0.198233
+  - -0.000147133
+  - -0.000430056
+  - 0.0
+calib:
+  calib_config_file: /workspace/catkin_ws/src/livox_camera_calib/config/config_outdoor.yaml
+  use_rough_calib: true
